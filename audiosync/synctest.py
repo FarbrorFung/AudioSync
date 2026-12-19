@@ -166,7 +166,7 @@ class SyncTest(Screen[None]):
     #wrap { padding: 0 1; }
     #help { height: 2; margin-top: 1; color: #9aa0b4; }
     Stage { height: 1fr; border: round #333; margin-top: 1; }
-    #readout { height: 5; border: round #444; content-align: center middle; }
+    #readout { height: 5; border: round #444; content-align: center middle; text-align: center; }
     #info { height: 1; color: #6b7280; }
     """
     BINDINGS = [

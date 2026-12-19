@@ -7,10 +7,7 @@ click plays. Because the square shows how far away the next beat is, you judge t
 just a single instant. Nudge the click earlier or later until it feels simultaneous with the
 flash, and the app tells you which side to delay and by how much.
 
-```
-DELAY  AUDIO  by 83 ms
-≈ 5.0 frames at 60 Hz   ·   mpv --audio-delay=+0.083
-```
+<p align="center"><img src="docs/screenshot.png" alt="AudioSync: the square filling up between beats, with the readout 'DELAY AUDIO by 80 ms'" width="760"></p>
 
 ## Install
 
